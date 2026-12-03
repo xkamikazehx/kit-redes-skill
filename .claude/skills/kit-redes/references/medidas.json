@@ -1,0 +1,33 @@
+{
+  "_nota": "Medidas en píxeles (ancho x alto). Revisadas en diciembre de 2026. 'zona_segura' es el área centrada donde el texto y el logo no se recortan.",
+  "youtube": {
+    "perfil":        {"w": 800,  "h": 800,  "tipo": "perfil"},
+    "banner":        {"w": 2560, "h": 1440, "tipo": "banner", "zona_segura": [1546, 423]},
+    "marca_de_agua": {"w": 150,  "h": 150,  "tipo": "marca_agua_cuadrada"},
+    "miniatura":     {"w": 1280, "h": 720,  "tipo": "plantilla"},
+    "portada_short": {"w": 1080, "h": 1920, "tipo": "vertical"}
+  },
+  "tiktok": {
+    "perfil":        {"w": 720,  "h": 720,  "tipo": "perfil"},
+    "portada_video": {"w": 1080, "h": 1920, "tipo": "vertical"},
+    "marca_de_agua": {"w": 600,  "h": 160,  "tipo": "marca_agua_texto"}
+  },
+  "instagram": {
+    "perfil":            {"w": 1080, "h": 1080, "tipo": "perfil"},
+    "post_cuadrado":     {"w": 1080, "h": 1080, "tipo": "plantilla"},
+    "post_vertical":     {"w": 1080, "h": 1350, "tipo": "plantilla"},
+    "historia":          {"w": 1080, "h": 1920, "tipo": "vertical"},
+    "portada_destacada": {"w": 1080, "h": 1920, "tipo": "destacada"},
+    "marca_de_agua":     {"w": 600,  "h": 160,  "tipo": "marca_agua_texto"}
+  },
+  "x": {
+    "perfil":        {"w": 400,  "h": 400,  "tipo": "perfil"},
+    "banner":        {"w": 1500, "h": 500,  "tipo": "banner", "zona_segura": [1100, 300]},
+    "post":          {"w": 1200, "h": 675,  "tipo": "plantilla"}
+  },
+  "twitch": {
+    "perfil":        {"w": 600,  "h": 600,  "tipo": "perfil"},
+    "banner":        {"w": 1920, "h": 480,  "tipo": "banner", "zona_segura": [1400, 300]},
+    "marca_de_agua": {"w": 600,  "h": 160,  "tipo": "marca_agua_texto"}
+  }
+}
